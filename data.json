@@ -1,0 +1,202 @@
+{
+  "pdf": {
+    "pages": "auto",
+    "paper": "a4",
+    "exclude": [],
+    "template": "technical",
+    "includeVisual": false
+  },
+  "theme": {
+    "mode": "dark",
+    "vars": {
+      "dark": {},
+      "light": {},
+      "common": {}
+    },
+    "fonts": {},
+    "preset": "technical-dark",
+    "variation": "standard",
+    "customThemes": [],
+    "iconAnimation": "lift"
+  },
+  "skills": [
+    {
+      "icon": "",
+      "items": [
+        "ITSM",
+        "CSM",
+        "HRSD",
+        "CMDB",
+        "Custom Applications"
+      ],
+      "category": "ServiceNow"
+    },
+    {
+      "icon": "",
+      "items": [
+        "JavaScript",
+        "Client Scripts",
+        "Business Rules",
+        "Script Includes",
+        "GlideAjax",
+        "UI Policies/Actions",
+        "Flow Designer",
+        "Workflow Editor",
+        "Service Catalog"
+      ],
+      "category": "Scripting & Flow"
+    },
+    {
+      "icon": "",
+      "items": [
+        "REST APIs",
+        "ServiceNow-to-ServiceNow",
+        "Import Sets",
+        "Transform Maps",
+        "HTML",
+        "CSS",
+        "XML",
+        "JSON",
+        "Agile/Scrum",
+        "ITIL v4"
+      ],
+      "category": "Integrations & Web"
+    }
+  ],
+  "profile": {
+    "name": "Anil Kumar Makkena",
+    "about": [
+      "Senior ServiceNow Developer with 5+ years of ServiceNow experience delivering enterprise ITSM, CSM and HRSD solutions. Skilled in Service Catalog, Flow Designer, Workflow Editor, server and client scripting, REST integrations, CMDB data handling and ACL/RBAC governance aligned with ITIL v4 and Agile practices."
+    ],
+    "email": "anilmakkena98@gmail.com",
+    "links": [],
+    "phone": "+91 9553521716",
+    "photo": {
+      "alt": "",
+      "src": ""
+    },
+    "title": "Senior ServiceNow Developer",
+    "status": "Open to new roles",
+    "ogImage": {
+      "alt": "",
+      "src": ""
+    },
+    "siteUrl": "",
+    "tagline": "Senior ServiceNow Developer with 5+ years of ServiceNow experience delivering enterprise ITSM, CSM and HRSD solutions.",
+    "location": "Bangalore, India",
+    "brandIcon": "",
+    "resumeUrl": "assets/anil-kumar-makkena-21841d87.pdf",
+    "shortName": "Anil",
+    "resumeMode": "file",
+    "resumeName": "Anil_Kumar_Makkena.pdf",
+    "yearsRounding": "near",
+    "experienceYears": "6"
+  },
+  "projects": [],
+  "sections": [],
+  "template": {
+    "look": "technical-terminal",
+    "pack": "software-it",
+    "skeleton": "technical-terminal"
+  },
+  "education": [
+    {
+      "degree": "B.Tech in Electronics and Communication Engineering",
+      "detail": "",
+      "endYear": "2019",
+      "startYear": "2015",
+      "institution": "Chebrolu Engineering College, Guntur, Andhra Pradesh"
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-1",
+      "role": "Senior Software Engineer",
+      "tech": [
+        "ITSM",
+        "HRSD",
+        "CMDB",
+        "Import Sets",
+        "Transform Maps"
+      ],
+      "company": "Infosol Technosol Pvt Ltd",
+      "endDate": null,
+      "summary": "",
+      "location": "Bangalore, India",
+      "startDate": "2024-10",
+      "highlights": [
+        "HRSD & ITSM Integrations: Designed and maintained REST/SOAP integrations linking external enterprise systems with ServiceNow HRSD and ITSM modules for automated ticket and employee data exchange.",
+        "Data Pipelines & CMDB Alignment: Configured Import Sets, Transform Maps, and scheduled data jobs to synchronize third-party records and maintain CMDB accuracy across environments.",
+        "Project – Enterprise eBonding & CMDB Data Bridge: Engineered reusable REST/SOAP eBonding connectors to synchronize external monitoring alerts and asset feeds directly into ServiceNow ITSM and CMDB tables.",
+        "Project – Legacy Ticketing-to-ServiceNow Integration Pipeline: Built automated extraction, field mapping, and scripted import validation routines to migrate high-volume historical ticket records seamlessly."
+      ]
+    },
+    {
+      "id": "exp-2",
+      "role": "System Engineer",
+      "tech": [
+        "ITSM",
+        "CSM",
+        "HRSD",
+        "Business Rules",
+        "Script Includes",
+        "Flow Designer",
+        "ITIL v4"
+      ],
+      "company": "Tata Consultancy Services (TCS)",
+      "endDate": "2024-10",
+      "summary": "",
+      "location": "India",
+      "startDate": "2022-03",
+      "highlights": [
+        "ITSM, CSM & HRSD Configuration: Customized core ITSM (Incident, Problem, Change), CSM case workflows, and HRSD lifecycle services aligned with ITIL v4 standards and SLA governance.",
+        "Client & Server Scripting: Built Business Rules, Script Includes, UI Policies, and Flow Designer automations to streamline case routing, task assignment, and record validation.",
+        "Project – Unified Service Desk & Case Routing Framework: Connected customer service cases with internal IT incident queues and HR service requests to accelerate cross-departmental triage and status visibility."
+      ]
+    },
+    {
+      "id": "exp-3",
+      "role": "Trainee Software Engineer",
+      "tech": [
+        "Service Catalog"
+      ],
+      "company": "Symplocos Solutions Limited",
+      "endDate": "2022-03",
+      "summary": "",
+      "location": "Bangalore, India",
+      "startDate": "2020-05",
+      "highlights": [
+        "Quality Assurance & Release Validation: Executed functional testing, regression cycles, UAT verification, and defect tracking across ServiceNow modules to safeguard production stability.",
+        "Platform Administration & User Management: Transitioned into day-to-day ServiceNow administration, resolving user queries, managing user accounts, assignment groups, role provisioning, and catalog access controls.",
+        "Project – Automated Access & Group Provisioning Portal: Streamlined user onboarding, group membership assignments, and self-service catalog request approvals to reduce manual administration overhead."
+      ]
+    }
+  ],
+  "sectionOrder": [
+    "projects",
+    "skills",
+    "experience",
+    "about",
+    "certifications",
+    "education"
+  ],
+  "sectionLabels": {
+    "about": "About",
+    "skills": "Stack",
+    "projects": "Projects",
+    "education": "Education",
+    "experience": "Experience",
+    "certifications": "Certifications"
+  },
+  "certifications": [
+    {
+      "abbr": "",
+      "icon": "",
+      "name": "Certified System Administrator (CSA)",
+      "year": "",
+      "issuer": "ServiceNow",
+      "credentialUrl": ""
+    }
+  ],
+  "hiddenSections": []
+}
