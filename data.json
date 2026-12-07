@@ -3,7 +3,7 @@
     "pages": "auto",
     "paper": "a4",
     "exclude": [],
-    "template": "technical",
+    "template": "modern",
     "includeVisual": false
   },
   "theme": {
@@ -14,7 +14,7 @@
       "common": {}
     },
     "fonts": {},
-    "preset": "technical-dark",
+    "preset": "bold-gradient",
     "variation": "standard",
     "customThemes": [],
     "iconAnimation": "lift"
@@ -95,9 +95,9 @@
   "projects": [],
   "sections": [],
   "template": {
-    "look": "technical-terminal",
+    "look": "studio-split",
     "pack": "software-it",
-    "skeleton": "technical-terminal"
+    "skeleton": "studio-split"
   },
   "education": [
     {
@@ -173,20 +173,20 @@
     }
   ],
   "sectionOrder": [
-    "projects",
+    "about",
     "skills",
     "experience",
-    "about",
-    "certifications",
-    "education"
+    "projects",
+    "education",
+    "certifications"
   ],
   "sectionLabels": {
-    "about": "About",
-    "skills": "Stack",
-    "projects": "Projects",
+    "about": "Profile",
+    "skills": "Capabilities",
+    "projects": "Selected work",
     "education": "Education",
     "experience": "Experience",
-    "certifications": "Certifications"
+    "certifications": "Credentials"
   },
   "certifications": [
     {

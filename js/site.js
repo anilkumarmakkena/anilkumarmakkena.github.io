@@ -229,10 +229,9 @@
      ------------------------------------------------------------------ */
   function draw(data) {
     DATA = R.normalise(data);
-    /* A published portfolio always opens dark on a fresh page load. Preview
-       frames still honour the mode selected by the editor via postMessage,
-       and the public header toggle can switch the open tab to light. */
-    themeMode = PREVIEW && (DATA.theme && DATA.theme.mode) === "light" ? "light" : "dark";
+    /* Preview, hosted pages and GitHub exports all start with the saved mode.
+       Visitors can still switch modes for the current page. */
+    themeMode = (DATA.theme && DATA.theme.mode) === "light" ? "light" : "dark";
     applyTheme();
 
     const pdf = DATA.pdf || {};
