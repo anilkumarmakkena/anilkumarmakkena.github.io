@@ -9,9 +9,9 @@
   "theme": {
     "mode": "dark",
     "vars": {
+      "common": {},
       "dark": {},
-      "light": {},
-      "common": {}
+      "light": {}
     },
     "fonts": {},
     "preset": "bold-gradient",
@@ -21,7 +21,6 @@
   },
   "skills": [
     {
-      "icon": "",
       "items": [
         "ITSM",
         "CSM",
@@ -32,7 +31,6 @@
       "category": "ServiceNow"
     },
     {
-      "icon": "",
       "items": [
         "JavaScript",
         "Client Scripts",
@@ -47,7 +45,6 @@
       "category": "Scripting & Flow"
     },
     {
-      "icon": "",
       "items": [
         "REST APIs",
         "ServiceNow-to-ServiceNow",
@@ -66,7 +63,7 @@
   "profile": {
     "name": "Anil Kumar Makkena",
     "about": [
-      "Senior ServiceNow Developer with 5+ years of ServiceNow experience delivering enterprise ITSM, CSM and HRSD solutions. Skilled in Service Catalog, Flow Designer, Workflow Editor, server and client scripting, REST integrations, CMDB data handling and ACL/RBAC governance aligned with ITIL v4 and Agile practices."
+      "Senior ServiceNow Developer with 5+ years of ServiceNow experience delivering enterprise ITSM, CSM and HRSD solutions."
     ],
     "email": "anilmakkena98@gmail.com",
     "links": [],
@@ -84,7 +81,6 @@
     "siteUrl": "",
     "tagline": "Senior ServiceNow Developer with 5+ years of ServiceNow experience delivering enterprise ITSM, CSM and HRSD solutions.",
     "location": "Bangalore, India",
-    "brandIcon": "",
     "resumeUrl": "assets/anil-kumar-makkena-21841d87.pdf",
     "shortName": "Anil",
     "resumeMode": "file",
@@ -95,9 +91,9 @@
   "projects": [],
   "sections": [],
   "template": {
-    "look": "studio-split",
+    "skeleton": "studio-split",
     "pack": "software-it",
-    "skeleton": "studio-split"
+    "look": "studio-split"
   },
   "education": [
     {
@@ -191,7 +187,6 @@
   "certifications": [
     {
       "abbr": "",
-      "icon": "",
       "name": "Certified System Administrator (CSA)",
       "year": "",
       "issuer": "ServiceNow",
